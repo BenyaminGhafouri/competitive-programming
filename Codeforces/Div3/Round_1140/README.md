@@ -4,7 +4,7 @@ Solutions implemented in C++.
 
 | Problem | Status |
 |---|---|
-| A | Pending |
+| A | Solved |
 | B | Pending |
 | C | Pending |
 | D | Pending |
